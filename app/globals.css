@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-kr), "Pretendard", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-brand: #1D4ED8;
+  --color-brand-dark: #1E3A8A;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+/* Diff highlights for 신구대조표 & 개정 히스토리 */
+.diff-added {
+  color: #1D4ED8;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  background-color: #EFF6FF;
+  border-radius: 3px;
+  padding: 0 2px;
+  font-weight: 600;
+}
+
+.diff-removed {
+  color: #DC2626;
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  background-color: #FEF2F2;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+/* Smooth subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

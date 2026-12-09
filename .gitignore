@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# env files (API keys must never be committed)
+.env
+.env*.local
+
+# admin patch backups & runtime cache
+.backups/
+.cache/
+.patch_baseline
+patch_*.zip
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
